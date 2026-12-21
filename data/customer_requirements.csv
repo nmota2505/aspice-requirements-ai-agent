@@ -1,0 +1,16 @@
+customer_id,module,customer_description,priority
+CUST_REQ_001,Temperature Control,The system shall allow the user to adjust the target cabin temperature within a range of 16 °C to 30 °C in 0.5 °C increments.,High
+CUST_REQ_002,Temperature Control,The system shall maintain the cabin temperature within ±1.0 °C of the target temperature in steady state.,High
+CUST_REQ_003,Sensors,The system shall read the interior temperature every 500 ms using two redundant sensors located on the dashboard and ceiling.,High
+CUST_REQ_004,Defrosting,The system must defrost the windshield quickly when the driver activates it.,High
+CUST_REQ_005,Blower Fan,The system shall provide at least 7 discrete fan speed levels in manual mode.,Medium
+CUST_REQ_006,Eco Mode,"When Eco Mode is activated, the system shall limit the maximum compressor power to 60% of its nominal capacity.",Medium
+CUST_REQ_007,Diagnostics,The system shall log a Diagnostic Trouble Code (DTC) in non-volatile memory if any temperature sensor reports an open circuit or short circuit for more than 2 seconds.,High
+CUST_REQ_008,User Interface,The climate control buttons and display must be easy to use and visible at night.,Medium
+CUST_REQ_009,Shutdown,"When the ignition transitions to OFF, the system shall save the last target temperature setting to non-volatile memory in less than 1 second.",Medium
+CUST_REQ_010,Air Quality,The system shall automatically switch to air recirculation when the particulate sensor detects a PM2.5 concentration greater than 50 µg/m³.,Low
+CUST_REQ_011,Acoustic Noise,The blower fan must not make too much noise at low speeds.,Low
+CUST_REQ_012,Safety,The system shall prevent the A/C compressor from engaging when the measured exterior temperature is below 2 °C to avoid evaporator freezing.,High
+CUST_REQ_013,Communication,The HVAC module shall transmit the current compressor status and target temperature over the CAN bus every 100 ms.,High
+CUST_REQ_014,Efficiency,The system shall optimize the vehicle's energy consumption in the best possible way at all times.,Medium
+CUST_REQ_015,Dual Zone,"The system shall allow independent temperature control for the driver and passenger, with a maximum allowed difference of 6 °C between both zones.",Medium

@@ -1,0 +1,39 @@
+{
+  "baseline_date": "2026-12-20",
+  "source_file": "data\\traceability_approved.csv",
+  "customer_requirements_input": 15,
+  "customer_requirements_covered": 15,
+  "system_requirement_rows": 30,
+  "traceability_coverage_pct": 100.0,
+  "verification_method_coverage_pct": 100.0,
+  "ambiguity": {
+    "expected_ids": [
+      "CUST_REQ_004",
+      "CUST_REQ_008",
+      "CUST_REQ_011",
+      "CUST_REQ_014"
+    ],
+    "flagged_ids": [
+      "CUST_REQ_004",
+      "CUST_REQ_008",
+      "CUST_REQ_011",
+      "CUST_REQ_014"
+    ],
+    "true_positives": 4,
+    "false_positives": 0,
+    "false_negatives": 0,
+    "recall_pct": 100.0,
+    "precision_pct": 100.0
+  },
+  "hitl_status_counts": {
+    "APPROVED": 22,
+    "PENDING": 8
+  },
+  "clean_approval_rate_pct": 73.3,
+  "hitl_completion_pct": 73.3,
+  "verification_method_counts": {
+    "Test": 22,
+    "Inspection": 4,
+    "Demonstration": 4
+  }
+}
